@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Modern Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./assits/calcutaor.css">
+</head>
+<body>
+  <div class="calculator-shell">
+    <div class="calculator-inner">
+      <header class="calc-header">
+        <div class="calc-header-left">
+          <div class="window-dots">
+            <span class="window-dot"></span>
+            <span class="window-dot"></span>
+            <span class="window-dot"></span>
+          </div>
+          <div class="calc-mode-pill">Calculator</div>
+        </div>
+        <div class="calc-header-right">
+          <span class="signal-dot"></span>
+          <span>Real‑time</span>
+        </div>
+      </header>
+
+      <section class="calc-display">
+        <div class="display-top">
+          <div class="display-expression" id="calc-expression">
+            <!-- you can inject current expression here -->
+          </div>
+          <div class="display-memory" id="calc-memory">
+            <!-- e.g. "M+" or "INV" -->
+          </div>
+        </div>
+        <div class="display-main">
+          <div class="display-value" id="calc-display">
+            0
+          </div>
+          <div class="display-meta">
+            <span id="calc-mode-chip">STD</span>
+            <span id="calc-angle-chip">DEG</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="calc-keypad-wrapper">
+        <div class="calc-keypad">
+          <!-- row 1 -->
+          <button class="calc-key key-utility key-danger"
+                  data-action="clear" id="key-clear">
+            <span>AC</span>
+          </button>
+          <button class="calc-key key-utility"
+                  data-action="sign" id="key-sign">
+            <span>±</span>
+          </button>
+          <button class="calc-key key-utility"
+                  data-action="percent" id="key-percent">
+            <span>%</span>
+          </button>
+          <button class="calc-key key-operator"
+                  data-operator="divide" data-value="/" id="key-divide">
+            <span>÷</span>
+          </button>
+
+          <!-- row 2 -->
+          <button class="calc-key" data-digit="7"><span>7</span></button>
+          <button class="calc-key" data-digit="8"><span>8</span></button>
+          <button class="calc-key" data-digit="9"><span>9</span></button>
+          <button class="calc-key key-operator"
+                  data-operator="multiply" data-value="*" id="key-multiply">
+            <span>×</span>
+          </button>
+
+          <!-- row 3 -->
+          <button class="calc-key" data-digit="4"><span>4</span></button>
+          <button class="calc-key" data-digit="5"><span>5</span></button>
+          <button class="calc-key" data-digit="6"><span>6</span></button>
+          <button class="calc-key key-operator"
+                  data-operator="subtract" data-value="-" id="key-minus">
+            <span>−</span>
+          </button>
+
+          <!-- row 4 -->
+          <button class="calc-key" data-digit="1"><span>1</span></button>
+          <button class="calc-key" data-digit="2"><span>2</span></button>
+          <button class="calc-key" data-digit="3"><span>3</span></button>
+          <button class="calc-key key-operator"
+                  data-operator="add" data-value="+" id="key-plus">
+            <span>+</span>
+          </button>
+
+          <!-- row 5 -->
+          <button class="calc-key key-zero" data-digit="0">
+            <span>0</span>
+          </button>
+          <button class="calc-key" data-decimal="."><span>.</span></button>
+          <button class="calc-key key-equal"
+                  data-action="equals" id="key-equals">
+            <span>=</span>
+          </button>
+        </div>
+      </section>
+
+      <footer class="calc-footer">
+        <div>
+          <span class="accent-dot"></span>
+          <span>Designed to be JS‑friendly.</span>
+        </div>
+        <div class="kbd-hint">
+          <span class="kbd">←</span>
+          <span>Backspace to delete</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+<script src="./assits/calculator.js"></script>
+</html>
